@@ -2,4 +2,4 @@
 ***
 
     Comitê Paralímpico Brasileiro - #MudeoImpossível
-    Brazilian Paralympic Committee #ChangetheImpossible
+    Brazilian Paralympic Committee - #ChangetheImpossible
