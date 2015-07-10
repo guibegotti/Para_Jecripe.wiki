@@ -2,9 +2,9 @@
 
 
 ##Overview
-This is a free code game project from UFABC's students and professor to introduce and disseminate the paralympic games in wide fashion!
-We aim to develop a digital game to afford public knowledge about Paralympic Sports.
+This is a free code game project from students and a professor of UFABC, to introduce and disseminate the Paralympic Games in a wide fashion!
+We aim to develop a digital game that increase the general knowledge about paralympic sports. Our goal is to learn and gain experience in game design and programming.
 
-Our goal is to learn and grow experience in game design and programming, being students from UFABC we have support from our Professor Dr. André Brandão, Brazilian Paralympic Committee and others supporters to achieve success in completing this extension project.
+We have the support of our Professor Dr. André Brandão, as well the Brazilian Paralympic Committee, and of other supporters who are helping us to achieve the completion of our extension project.
 
-Thus the project will enlighten the ordinary public about Paralympic Sports, it will be too a very playful game in a way that the player would be interested and search more about this awesome topic.
+We hope that our game will help enlighten the general public about the Paralympic Games, and that it will also be a fun and entertaining experience, so as to encourage the player to search for more information about this awesome topic.
