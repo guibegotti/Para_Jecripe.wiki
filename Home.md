@@ -1,8 +1,8 @@
-# Welcome to the Jecripe_Paralympic wiki!
+# Welcome to the Para_Jecripe wiki!
 
 
 ##Overview
-This is a free code game project from students and a professor of UFABC, to introduce and disseminate the Paralympic Games in a wide fashion!
+This is a free code game project from UFABC's students and a professor, to introduce and disseminate the Paralympic Games in a wide fashion!
 We aim to develop a digital game that increase the general knowledge about paralympic sports. Our goal is to learn and gain experience in game design and programming.
 
 We have the support of our Professor Dr. André Brandão, as well the Brazilian Paralympic Committee, and of other supporters who are helping us to achieve the completion of our extension project.
